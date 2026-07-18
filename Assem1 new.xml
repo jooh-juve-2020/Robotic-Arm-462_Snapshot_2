@@ -1,0 +1,774 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<SimscapeMultibodyImportXML version="2.0" xmlns="urn:mathworks:SimscapeMultibody:import" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+<Created by="" on="07/13/26||13:26:01" using="Simscape Multibody Link Version 7.4" from="SolidWorks 34.0.0"/>
+<ModelUnits mass="kilogram" length="millimeter"/>
+<DataUnits mass="kilogram" length="meter"/>
+<RootAssembly name="Assem1 new" uid="Assem1 new" version="182">
+<AssemblyFile name="Assem1 new.SLDASM" type="SolidWorks Assembly"/>
+<InstanceTree>
+<Instance name="base-1" uid="base-1" grounded="true" entityUid="base*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0.70521451836818549 0.86197727530996793 1.3414019407739839</Translation>
+</Transform>
+</Instance>
+<Instance name="crank bar red-1" uid="crank bar red-1" entityUid="crank bar red*:*Default">
+<Transform>
+<Rotation>-0.84760571006532093 0 -0.53062657327414664 0 1 2.2376582339295746e-16 0.53062657327414664 2.3270917744211648e-16 -0.84760571006532093</Rotation>
+<Translation>0.77302297517345653 0.9519772753099679 1.2989518149120285</Translation>
+</Transform>
+</Instance>
+<Instance name="crank bar red-2" uid="crank bar red-2" entityUid="crank bar red*:*Default">
+<Transform>
+<Rotation>0.84760571006532104 0 0.53062657327414642 0 1 0 -0.53062657327414642 0 0.84760571006532104</Rotation>
+<Translation>0.70521451836823412 0.87197727530996794 1.3414019407739584</Translation>
+</Transform>
+</Instance>
+<Instance name="crank bar blue-2" uid="crank bar blue-2" entityUid="crank bar blue*:*Default">
+<Transform>
+<Rotation>0.5748500447956304 0 -0.81825877691501836 0 1 0 0.81825877691501836 1.1737359874823011e-16 0.5748500447956304</Rotation>
+<Translation>0.59024450940902218 0.88197727530997427 1.1777501853909997</Translation>
+</Transform>
+</Instance>
+<Instance name="crank bar blue-3" uid="crank bar blue-3" entityUid="crank bar blue*:*Default">
+<Transform>
+<Rotation>-0.57485004479563062 1.8104753377621178e-15 -0.81825877691501814 -1.5197673223959495e-16 -1 -2.105827099004952e-15 -0.81825877691501814 -1.0861785071529376e-15 0.57485004479563062</Rotation>
+<Translation>0.77302297517337615 0.9519772753099679 1.2989518149120762</Translation>
+</Transform>
+</Instance>
+<Instance name="crank bar blue-4" uid="crank bar blue-4" entityUid="crank bar blue*:*Default">
+<Transform>
+<Rotation>-0.57485004479563118 0 0.81825877691501803 0 1 0 -0.81825877691501803 0 -0.57485004479563118</Rotation>
+<Translation>0.77302297517337826 0.88197727530997427 1.2989518149120751</Translation>
+</Transform>
+</Instance>
+<Instance name="crank bar blue-1" uid="crank bar blue-1" entityUid="crank bar blue*:*Default">
+<Transform>
+<Rotation>0.57485004479563051 0 -0.81825877691501825 0 0.99999999999999989 0 0.81825877691501836 0 0.5748500447956304</Rotation>
+<Translation>0.59024450940902218 0.94197727530996789 1.1777501853909997</Translation>
+</Transform>
+</Instance>
+<Instance name="bar angle-1" uid="bar angle-1" entityUid="bar angle*:*Default">
+<Transform>
+<Rotation>0.84760571006532048 0 0.53062657327414775 0 1 0 -0.53062657327414775 0 0.84760571006532048</Rotation>
+<Translation>0.59024450940909845 0.89197727530997428 1.1777501853909615</Translation>
+</Transform>
+</Instance>
+<Instance name="crank bar blue-5" uid="crank bar blue-5" entityUid="crank bar blue*:*Default">
+<Transform>
+<Rotation>0.57485004479563118 -1.8834021849292816e-15 -0.81825877691501792 1.9065437407458239e-15 1 -9.6231834276859228e-16 0.81825877691501792 -1.0068574069894776e-15 0.57485004479563118</Rotation>
+<Translation>0.62779517974716148 0.87197727530996794 1.1447358376440477</Translation>
+</Transform>
+</Instance>
+<Instance name="triangular plate-1" uid="triangular plate-1" entityUid="triangular plate*:*Default">
+<Transform>
+<Rotation>0.19631857338403588 0 0.98054016630857954 0 -1 0 0.98054016630857954 0 -0.19631857338403588</Rotation>
+<Translation>0.62779517974804178 0.87197727530996794 1.1447358376435652</Translation>
+</Transform>
+</Instance>
+<Instance name="crank bar blue-6" uid="crank bar blue-6" entityUid="crank bar blue*:*Default">
+<Transform>
+<Rotation>0.46416613906933107 0 0.88574815570876053 0 1 0 -0.88574815570876053 0 0.46416613906933107</Rotation>
+<Translation>0.48759535292606276 0.87197727530997438 1.3058728082172786</Translation>
+</Transform>
+</Instance>
+<Instance name="ring-1" uid="ring-1" entityUid="ring*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0.59024450940905926 0.87197727530998426 1.1777501853909802</Translation>
+</Transform>
+</Instance>
+<Instance name="fork-1" uid="fork-1" entityUid="fork*:*Default">
+<Transform>
+<Rotation>1.8104753377620508e-15 0.064153289317527853 0.99794005605033287 -1 1.2081932188740857e-15 1.7503821635480438e-15 -1.0861785071529327e-15 -0.99794005605033287 0.064153289317527937</Rotation>
+<Translation>0.49741128159518905 0.95197727530997434 1.3548998165327295</Translation>
+</Transform>
+</Instance>
+</InstanceTree>
+<Constraints>
+<Concentric name="Concentric2">
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>base-1</Uid>
+</InstancePath>
+<Position>0 0.10999999999999999 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>crank bar red-1</Uid>
+</InstancePath>
+<Position>0.07999999999999996 0.010000000000000009 2.2204460492503131e-16</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric3">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>base-1</Uid>
+</InstancePath>
+<Position>0 0.10999999999999999 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>crank bar red-1</Uid>
+</InstancePath>
+<Position>0.07999999999999996 0 2.2204460492503131e-16</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident1">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>base-1</Uid>
+</InstancePath>
+<Position>0 0.099999999999999978 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>crank bar red-1</Uid>
+</InstancePath>
+<Position>0 0.010000000000000009 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric4">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>base-1</Uid>
+</InstancePath>
+<Position>0 0.010000000000000009 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>crank bar red-2</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident2">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>base-1</Uid>
+</InstancePath>
+<Position>0 0.010000000000000009 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>crank bar red-2</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric6">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>crank bar red-1</Uid>
+</InstancePath>
+<Position>0.07999999999999996 0 2.2204460492503131e-16</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>crank bar blue-1</Uid>
+</InstancePath>
+<Position>0.19999999999999973 0 0</Position>
+<Axis>0 0.99999999999999989 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident3">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>crank bar red-1</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>crank bar blue-1</Uid>
+</InstancePath>
+<Position>0 0.010000000000000009 0</Position>
+<Axis>0 0.99999999999999989 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric7">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>crank bar red-2</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>crank bar blue-2</Uid>
+</InstancePath>
+<Position>0.19999999999999996 0 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident4">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>crank bar red-2</Uid>
+</InstancePath>
+<Position>0 0.010000000000000009 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>crank bar blue-2</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric10">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>crank bar red-1</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>crank bar blue-3</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident5">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>crank bar red-1</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>crank bar blue-3</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric11">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>crank bar red-2</Uid>
+</InstancePath>
+<Position>0.07999999999999996 0 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>crank bar blue-4</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident6">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>crank bar red-2</Uid>
+</InstancePath>
+<Position>0 0.010000000000000009 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>crank bar blue-4</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric12">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>crank bar blue-4</Uid>
+</InstancePath>
+<Position>0.19999999999999996 0 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>bar angle-1</Uid>
+</InstancePath>
+<Position>0.080000000000000071 0 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident7">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>crank bar blue-4</Uid>
+</InstancePath>
+<Position>0 0.010000000000000009 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>bar angle-1</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric13">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>crank bar blue-3</Uid>
+</InstancePath>
+<Position>0.20000000000000018 0 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>bar angle-1</Uid>
+</InstancePath>
+<Position>0.080000000000000071 0 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident8">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>crank bar blue-3</Uid>
+</InstancePath>
+<Position>0 0.010000000000000009 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>bar angle-1</Uid>
+</InstancePath>
+<Position>0 0.050000000000000044 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric14">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>crank bar blue-2</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>bar angle-1</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident9">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>crank bar blue-2</Uid>
+</InstancePath>
+<Position>0 0.010000000000000009 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>bar angle-1</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric15">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>crank bar blue-1</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 0.99999999999999989 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>bar angle-1</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident10">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>crank bar blue-1</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 -0.99999999999999989 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>bar angle-1</Uid>
+</InstancePath>
+<Position>0 0.050000000000000044 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric16">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>base-1</Uid>
+</InstancePath>
+<Position>0.03755067033813575 0.010000000000000009 -0.033014347746951556</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>crank bar blue-5</Uid>
+</InstancePath>
+<Position>0.20000000000000018 -1.1102230246251565e-16 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident11">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>base-1</Uid>
+</InstancePath>
+<Position>0 0.010000000000000009 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>crank bar blue-5</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric18">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>crank bar blue-5</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>triangular plate-1</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident12">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>crank bar blue-5</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>triangular plate-1</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric19">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>triangular plate-1</Uid>
+</InstancePath>
+<Position>-0.024999999999999911 0 -0.04330127018922203</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>crank bar blue-6</Uid>
+</InstancePath>
+<Position>0.20000000000000018 0 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident13">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>triangular plate-1</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>crank bar blue-6</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric20">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>bar angle-1</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>ring-1</Uid>
+</InstancePath>
+<Position>0 0.010000000000000009 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric21">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>triangular plate-1</Uid>
+</InstancePath>
+<Position>0.024999999999999911 0 -0.043301270189221974</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>ring-1</Uid>
+</InstancePath>
+<Position>0 0.010000000000000009 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric22">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>bar angle-1</Uid>
+</InstancePath>
+<Position>-0.17268627570835504 0 0.10089326133086418</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>fork-1</Uid>
+</InstancePath>
+<Position>0.069999999999999951 0 0</Position>
+<Axis>-1 0 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident15">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>bar angle-1</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>fork-1</Uid>
+</InstancePath>
+<Position>0.059999999999999942 -0.012000000000000011 -0.041839717549852495</Position>
+<Axis>-1 0 2.0807923504293372e-16</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric23">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>bar angle-1</Uid>
+</InstancePath>
+<Position>-0.17268627570835504 0 0.10089326133086418</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>fork-1</Uid>
+</InstancePath>
+<Position>0.069999999999999951 0 0</Position>
+<Axis>-1 0 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident16">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>bar angle-1</Uid>
+</InstancePath>
+<Position>0 0.050000000000000044 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>fork-1</Uid>
+</InstancePath>
+<Position>0.010000000000000009 -0.011999999999999789 -0.041839717549852495</Position>
+<Axis>1 0 -1.3504385722329616e-16</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric24">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>crank bar blue-6</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>fork-1</Uid>
+</InstancePath>
+<Position>0.020000000000000018 0.048296291314453565 -0.012940952255125926</Position>
+<Axis>1 0 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident17">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>crank bar blue-6</Uid>
+</InstancePath>
+<Position>0 0.010000000000000009 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>fork-1</Uid>
+</InstancePath>
+<Position>0.069999999999999951 0 0</Position>
+<Axis>1 0 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+</Constraints>
+</RootAssembly>
+<Assemblies>
+</Assemblies>
+<Parts>
+<Part name="bar angle" uid="bar angle*:*Default" version="121">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="bar angle.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.33206665167209826</Mass>
+<CenterOfMass>-0.05153123134900979 0.025000000000000001 0.037210208427875181</CenterOfMass>
+<Inertia>0.00046843622196945467 0.0022272825096644692 0.0018972073925583892 0 0.00080522049324053017 0</Inertia>
+</MassProperties>
+<GeometryFile name="bar angle_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.50196078431372548" g="0.50196078431372548" b="0.50196078431372548" a="1"/>
+<Diffuse r="0.50196078431372548" g="0.50196078431372548" b="0.50196078431372548" a="1"/>
+<Specular r="0.25098039215686274" g="0.25098039215686274" b="0.25098039215686274" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="base" uid="base*:*Default" version="223">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="base.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.48238294770428169</Mass>
+<CenterOfMass>0.015128504660892118 0.055183168359915533 0.040850349833751784</CenterOfMass>
+<Inertia>0.0022478916559059738 0.0018159370733825001 0.0015338257938715052 6.5264847547265506e-06 0.00010136440962701842 -1.9811618710086716e-06</Inertia>
+</MassProperties>
+<GeometryFile name="base_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="1" g="1" b="0.50196078431372548" a="1"/>
+<Diffuse r="1" g="1" b="0.50196078431372548" a="1"/>
+<Specular r="0.5" g="0.5" b="0.25098039215686274" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="crank bar blue" uid="crank bar blue*:*Default" version="115">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="crank bar blue.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.048989601685880783</Mass>
+<CenterOfMass>0.10000000000000001 0.0049999999999999992 0</CenterOfMass>
+<Inertia>2.8254058663502735e-06 0.00017703433523007697 0.00017502542272515806 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="crank bar blue_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0" g="0.031372549019607843" b="0.87450980392156863" a="1"/>
+<Diffuse r="0" g="0.031372549019607843" b="0.87450980392156863" a="1"/>
+<Specular r="0" g="0.015686274509803921" b="0.43725490196078431" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="crank bar red" uid="crank bar red*:*Default" version="114">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="crank bar red.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.022153097094374404</Mass>
+<CenterOfMass>0.040000000000000001 0.0049999999999999992 0</CenterOfMass>
+<Inertia>1.2592518285727466e-06 1.80358407232383e-05 1.7145807179571795e-05 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="crank bar red_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="1" g="0" b="0" a="1"/>
+<Diffuse r="1" g="0" b="0" a="1"/>
+<Specular r="0.5" g="0" b="0" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="fork" uid="fork*:*Default" version="188">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="fork.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.10167655031396464</Mass>
+<CenterOfMass>0.037418742214175127 0.0052500835560668705 -0.054807098412553046</CenterOfMass>
+<Inertia>0.00015655225022530065 0.00021686580653673641 8.9426171347600273e-05 -7.4805540723360208e-06 -1.1251735372740855e-05 -7.3450035342260209e-06</Inertia>
+</MassProperties>
+<GeometryFile name="fork_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.50196078431372548" g="0" b="0.50196078431372548" a="1"/>
+<Diffuse r="0.50196078431372548" g="0" b="0.50196078431372548" a="1"/>
+<Specular r="0.25098039215686274" g="0" b="0.25098039215686274" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="ring" uid="ring*:*Default" version="110">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="ring.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.0027567475535253878</Mass>
+<CenterOfMass>0 0.0050000000000000001 0</CenterOfMass>
+<Inertia>1.609825706777504e-07 2.7601934879674441e-07 1.6098257067775046e-07 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="ring_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.50196078431372548" g="0.50196078431372548" b="1" a="1"/>
+<Diffuse r="0.50196078431372548" g="0.50196078431372548" b="1" a="1"/>
+<Specular r="0.25098039215686274" g="0.25098039215686274" b="0.5" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="triangular plate" uid="triangular plate*:*Default" version="110">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="triangular plate.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.028047773365542025</Mass>
+<CenterOfMass>0 0.0049999999999999992 -0.028867513459481273</CenterOfMass>
+<Inertia>7.7305463705052206e-06 1.4993629851584773e-05 7.7305463705052528e-06 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="triangular plate_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0" g="1" b="0" a="1"/>
+<Diffuse r="0" g="1" b="0" a="1"/>
+<Specular r="0" g="0.5" b="0" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+</Parts>
+</SimscapeMultibodyImportXML>
